@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-18T14:22:00.312Z",
-  "totalRecords": 15103,
-  "skippedNoLocation": 22,
-  "skippedNoEvidence": 10,
+  "generatedAt": "2026-11-25T15:51:38.984Z",
+  "totalRecords": 15211,
+  "skippedNoLocation": 24,
+  "skippedNoEvidence": 5,
   "geocodeSources": {
     "csv": 0,
-    "city": 13140,
-    "county": 1838,
-    "state": 125
+    "city": 13233,
+    "county": 1851,
+    "state": 127
   },
-  "uniqueAgencies": 7733,
+  "uniqueAgencies": 7727,
   "uniqueTechnologies": 12,
   "uniqueStates": 51,
-  "recordsWithYear": 14098,
-  "yearCoveragePct": 93.3,
+  "recordsWithYear": 14152,
+  "yearCoveragePct": 93,
   "technologies": [
     "Automated License Plate Readers",
     "Body-worn Cameras",
@@ -23,8 +23,8 @@
     "Face Recognition",
     "Fusion Center",
     "Gunshot Detection",
-    "Predictive Policing",
     "Real-Time Crime Center",
+    "Software-Directed Policing",
     "Third-party Investigative Platforms",
     "Video Analytics"
   ],
@@ -84,69 +84,69 @@
   "topTechnologies": [
     {
       "label": "Body-worn Cameras",
-      "count": 5457
+      "count": 5634
     },
     {
       "label": "Automated License Plate Readers",
-      "count": 4090
+      "count": 3861
     },
     {
       "label": "Drones",
-      "count": 1826
+      "count": 1929
     },
     {
       "label": "Third-party Investigative Platforms",
-      "count": 1062
+      "count": 1071
     },
     {
       "label": "Face Recognition",
-      "count": 980
+      "count": 987
     },
     {
       "label": "Camera Registry",
-      "count": 756
-    },
-    {
-      "label": "Gunshot Detection",
-      "count": 245
+      "count": 829
     },
     {
       "label": "Real-Time Crime Center",
-      "count": 242
+      "count": 253
     },
     {
-      "label": "Predictive Policing",
-      "count": 200
+      "label": "Gunshot Detection",
+      "count": 246
+    },
+    {
+      "label": "Software-Directed Policing",
+      "count": 152
     },
     {
       "label": "Video Analytics",
-      "count": 84
+      "count": 88
     }
   ],
   "topStates": [
     {
       "label": "CA",
-      "count": 1084
+      "count": 1126
     },
     {
       "label": "NJ",
-      "count": 1049
+      "count": 1062
     },
     {
       "label": "FL",
-      "count": 943
+      "count": 931
     },
     {
       "label": "TX",
-      "count": 908
+      "count": 912
     },
     {
       "label": "IL",
-      "count": 862
+      "count": 857
     },
     {
       "label": "OH",
-      "count": 833
+      "count": 834
     },
     {
       "label": "MI",
@@ -154,25 +154,25 @@
     },
     {
       "label": "TN",
-      "count": 677
+      "count": 680
     },
     {
       "label": "MA",
-      "count": 628
+      "count": 622
     },
     {
       "label": "GA",
-      "count": 532
+      "count": 547
     }
   ],
   "topVendors": [
     {
       "label": "Flock Safety",
-      "count": 2705
+      "count": 2515
     },
     {
       "label": "Axon",
-      "count": 900
+      "count": 1018
     },
     {
       "label": "SoundThinking",
@@ -180,7 +180,7 @@
     },
     {
       "label": "DJI",
-      "count": 660
+      "count": 633
     },
     {
       "label": "Idemia",
@@ -188,19 +188,19 @@
     },
     {
       "label": "Motorola Solutions",
-      "count": 222
+      "count": 234
     },
     {
       "label": "CRIMEWATCH",
       "count": 173
     },
     {
-      "label": "WatchGuard",
-      "count": 162
+      "label": "Fusus",
+      "count": 164
     },
     {
-      "label": "Fusus",
-      "count": 156
+      "label": "WatchGuard",
+      "count": 163
     },
     {
       "label": "LexisNexis",
@@ -215,5 +215,5 @@
   "licenseUrl": "https://www.eff.org/copyright",
   "csvOrigin": "EFF live download",
   "live": true,
-  "sourceLastUpdated": "2026-11-18"
+  "sourceLastUpdated": "2026-11-25"
 }
