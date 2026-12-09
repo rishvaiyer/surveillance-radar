@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T05:23:06.170Z",
-  "totalRecords": 15211,
+  "generatedAt": "2026-12-09T19:11:37.974Z",
+  "totalRecords": 15210,
   "skippedNoLocation": 24,
   "skippedNoEvidence": 5,
   "geocodeSources": {
     "csv": 0,
-    "city": 13233,
+    "city": 13232,
     "county": 1851,
     "state": 127
   },
-  "uniqueAgencies": 7727,
+  "uniqueAgencies": 7726,
   "uniqueTechnologies": 12,
   "uniqueStates": 51,
-  "recordsWithYear": 14152,
+  "recordsWithYear": 14151,
   "yearCoveragePct": 93,
   "technologies": [
     "Automated License Plate Readers",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Automated License Plate Readers",
-      "count": 3861
+      "count": 3860
     },
     {
       "label": "Drones",
@@ -168,7 +168,7 @@
   "topVendors": [
     {
       "label": "Flock Safety",
-      "count": 2515
+      "count": 2514
     },
     {
       "label": "Axon",
@@ -215,5 +215,5 @@
   "licenseUrl": "https://www.eff.org/copyright",
   "csvOrigin": "EFF live download",
   "live": true,
-  "sourceLastUpdated": "2026-12-03"
+  "sourceLastUpdated": "2026-12-09"
 }
