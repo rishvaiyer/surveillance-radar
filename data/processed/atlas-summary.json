@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:31:28.460Z",
+  "generatedAt": "2026-12-30T12:59:31.797Z",
   "totalRecords": 15210,
   "skippedNoLocation": 24,
   "skippedNoEvidence": 5,
@@ -215,5 +215,5 @@
   "licenseUrl": "https://www.eff.org/copyright",
   "csvOrigin": "EFF live download",
   "live": true,
-  "sourceLastUpdated": "2026-12-23"
+  "sourceLastUpdated": "2026-12-30"
 }
